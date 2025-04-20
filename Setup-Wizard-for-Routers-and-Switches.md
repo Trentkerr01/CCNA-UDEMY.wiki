@@ -1,3 +1,7 @@
+
+[14-02+Basic+Router+and+Switch+Configuration (1).pdf](https://github.com/user-attachments/files/19826740/14-02%2BBasic%2BRouter%2Band%2BSwitch%2BConfiguration.1.pdf)
+
+
 # Setup Wizard for Routers and Switches
 
 Router > enable
